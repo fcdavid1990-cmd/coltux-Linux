@@ -82,6 +82,43 @@ Jeder ist herzlich eingeladen, das Projekt zu unterstützen:
 ColTux Linux ist ein unabhängiges Linux-Projekt von David Heil.
 
 Wir möchten zeigen, dass Linux individuell, kreativ, vielseitig und für möglichst viele Menschen zugänglich sein kann.
+# 🐧 ColTux DEB Installer 1.0
+
+Introducing the first release of ColTux DEB Installer, a graphical package installation tool developed for ColTux Linux and Debian.
+
+## Features
+
+- Graphical installation of `.deb` packages
+- Automatic dependency checks using APT
+- Package information preview
+- Administrator authentication via PolicyKit
+- Installation progress indicator
+- Detailed installation log
+- User-friendly ColTux design
+
+## System requirements
+
+- Debian 13 or ColTux Linux Debian Edition
+- Python 3 and Tkinter
+- A graphical desktop environment
+
+## Installation
+
+Download the DEB package and install it using APT:
+
+`sudo apt install ./coltux-deb-installer_1.0-1_all.deb`
+
+After installation, launch ColTux DEB Installer from the application menu.
+
+## Development status
+
+This is an initial test release. Feedback, bug reports and suggestions are welcome.
+
+**Developer:** David Heil
+
+**Website:** https://1000-linux-games-1.jimdosite.com
+
+Enjoy ColTux Linux! 🐧
 
 ---
 
